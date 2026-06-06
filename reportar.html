@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk UTM - Reportar Incidente</title>
+</head>
+<body bgcolor="#F0F4F8">
+
+<!-- ENCABEZADO PRINCIPAL -->
+<table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="#1F4E79">
+    <tr>
+        <td align="center">
+            <font color="white" size="6"><b>&#128187; SISTEMA HELP DESK &mdash; UTM</b></font><br>
+            <font color="#D6E4F0" size="3">Universidad T&eacute;cnica de Manab&iacute; &mdash; Soporte T&eacute;cnico Institucional</font>
+        </td>
+    </tr>
+</table>
+
+<!-- BARRA DE NAVEGACIÓN -->
+<table width="100%" border="2" cellpadding="8" cellspacing="0" bgcolor="#2E75B6">
+    <tr>
+        <td width="33%" align="center">
+            <font color="white">&#127968; <a href="index.html" style="color:white;">Dashboard</a></font>
+        </td>
+        <td width="33%" align="center" bgcolor="#1F4E79">
+            <font color="white"><b>&#128221; <a href="reportar.html" style="color:white;">Reportar Incidente</a></b></font>
+        </td>
+        <td width="33%" align="center">
+            <font color="white">&#128203; <a href="tickets.html" style="color:white;">Ver Tickets</a></font>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<!-- CONTENIDO PRINCIPAL -->
+<table width="100%" border="0" cellpadding="8" cellspacing="6">
+    <tr valign="top">
+
+        <!-- COLUMNA FORMULARIO -->
+        <td width="75%">
+
+            <!-- INTRODUCCIÓN -->
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#1F4E79">
+                        <font color="white" size="4"><b>&#128221; Reportar Nuevo Incidente</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Complete el siguiente formulario con los detalles del incidente.
+                        Los campos marcados con <b>*</b> son <b>obligatorios</b>.
+                        Su solicitud ser&aacute; atendida seg&uacute;n la prioridad asignada.
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- FORMULARIO -->
+            <form action="#" method="post">
+
+                <!-- SECCIÓN: DATOS DEL SOLICITANTE -->
+                <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                    <tr>
+                        <td colspan="2" bgcolor="#2E75B6">
+                            <font color="white" size="3"><b>&#128100; Secci&oacute;n 1 &mdash; Datos del Solicitante</b></font>
+                        </td>
+                    </tr>
+                    <tr bgcolor="#F0F4F8">
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Nombre completo *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="text" name="nombre" id="nombre"
+                                               size="40"
+                                               placeholder="Ej. Juan P&eacute;rez L&oacute;pez"
+                                               required>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Correo institucional *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="email" name="correo" id="correo"
+                                               size="40"
+                                               placeholder="usuario@utm.edu.ec"
+                                               required>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr bgcolor="#F0F4F8">
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Departamento / Facultad *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="text" name="departamento" id="departamento"
+                                               size="40"
+                                               placeholder="Ej. Facultad de Ciencias Inform&aacute;ticas"
+                                               required>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Extensi&oacute;n telef&oacute;nica</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="text" name="extension" id="extension"
+                                               size="40"
+                                               placeholder="Ej. 2345">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <br>
+
+                <!-- SECCIÓN: DETALLES DEL INCIDENTE -->
+                <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                    <tr>
+                        <td colspan="2" bgcolor="#2E75B6">
+                            <font color="white" size="3"><b>&#9888; Secci&oacute;n 2 &mdash; Detalles del Incidente</b></font>
+                        </td>
+                    </tr>
+
+                    <!-- Título -->
+                    <tr bgcolor="#F0F4F8">
+                        <td colspan="2">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>T&iacute;tulo del incidente *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="text" name="titulo" id="titulo"
+                                               size="80"
+                                               placeholder="Ej. No hay acceso a Internet en el laboratorio 3"
+                                               required>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Categoría y Fecha -->
+                    <tr bgcolor="#F0F4F8">
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Categor&iacute;a *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <select name="categoria" id="categoria" required>
+                                            <option value="">-- Seleccione una categor&iacute;a --</option>
+                                            <option value="red">&#127760; Red</option>
+                                            <option value="hardware">&#128421; Hardware</option>
+                                            <option value="software">&#128187; Software</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="50%">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Fecha en que ocurri&oacute; el incidente</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="date" name="fecha" id="fecha">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Prioridad -->
+                    <tr bgcolor="#F0F4F8">
+                        <td colspan="2">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td colspan="3"><b>Nivel de Prioridad *</b></td>
+                                </tr>
+                                <tr>
+                                    <td width="33%" bgcolor="#FFF0F0" align="center">
+                                        <input type="radio" name="prioridad" value="alta" id="alta" required>
+                                        <label for="alta">
+                                            <b>&#128308; ALTA</b><br>
+                                            <small>Servicio completamente inoperativo</small>
+                                        </label>
+                                    </td>
+                                    <td width="33%" bgcolor="#FFF8E0" align="center">
+                                        <input type="radio" name="prioridad" value="media" id="media">
+                                        <label for="media">
+                                            <b>&#128992; MEDIA</b><br>
+                                            <small>Servicio con limitaciones significativas</small>
+                                        </label>
+                                    </td>
+                                    <td width="33%" bgcolor="#F0FFF0" align="center">
+                                        <input type="radio" name="prioridad" value="baja" id="baja">
+                                        <label for="baja">
+                                            <b>&#128994; BAJA</b><br>
+                                            <small>Consulta o mejora sin urgencia</small>
+                                        </label>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Descripción -->
+                    <tr bgcolor="#F0F4F8">
+                        <td colspan="2">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Descripci&oacute;n detallada del incidente *</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <textarea name="descripcion" id="descripcion"
+                                                  rows="6" cols="90"
+                                                  placeholder="Describa el problema con el mayor detalle posible: qu&eacute; ocurri&oacute;, cu&aacute;ndo empez&oacute;, qu&eacute; equipos est&aacute;n afectados, cu&aacute;ntos usuarios se ven perjudicados..."
+                                                  required></textarea>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Adjunto -->
+                    <tr bgcolor="#F0F4F8">
+                        <td colspan="2">
+                            <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                                <tr bgcolor="#D6E4F0">
+                                    <td><b>Adjuntar captura de pantalla (opcional)</b></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input type="file" name="adjunto" id="adjunto" accept="image/*">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <br>
+
+                <!-- SECCIÓN: CONFIRMACIÓN -->
+                <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                    <tr>
+                        <td bgcolor="#2E75B6">
+                            <font color="white" size="3"><b>&#9989; Secci&oacute;n 3 &mdash; Confirmaci&oacute;n y Env&iacute;o</b></
+                        </td>
+                    </tr>
+                    <tr bgcolor="#F9FFF9">
+                        <td>
+                            <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <input type="checkbox" name="confirmacion" id="confirmacion" required>
+                                        <label for="confirmacion">
+                                            Confirmo que la informaci&oacute;n proporcionada es correcta
+                                            y autorizo al equipo de soporte a acceder al equipo afectado
+                                            de ser necesario.
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr bgcolor="#D6E4F0">
+                                    <td align="center">
+                                        &nbsp;&nbsp;
+                                        <input type="submit" value="  &#128228; Enviar Reporte de Incidente  ">
+                                        &nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="reset" value="  &#128465; Limpiar Formulario  ">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+            </form>
+
+        </td>
+
+        <!-- BARRA LATERAL -->
+        <td width="25%" valign="top">
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#9203; Tiempos de Respuesta</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                            <tr bgcolor="#FFF0F0">
+                                <td><b>&#128308; Alta</b></td>
+                                <td align="center">2 horas</td>
+                            </tr>
+                            <tr bgcolor="#FFF8E0">
+                                <td><b>&#128992; Media</b></td>
+                                <td align="center">24 horas</td>
+                            </tr>
+                            <tr bgcolor="#F0FFF0">
+                                <td><b>&#128994; Baja</b></td>
+                                <td align="center">72 horas</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#128161; Consejos &Uacute;tiles</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <ul>
+                            <li>Incluya el n&uacute;mero de serie del equipo si aplica</li>
+                            <li>Indique cu&aacute;ntos usuarios est&aacute;n afectados</li>
+                            <li>Adjunte una captura del error si es posible</li>
+                            <li>Para emergencias llame al <b>ext. 2500</b></li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#128222; Contacto Directo</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <br>
+                        <b>Ext. 2500</b><br><br>
+                        <a href="mailto:soporte@utm.edu.ec">soporte@utm.edu.ec</a>
+                        <br><br>
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+</table>
+
+<!-- PIE DE PÁGINA -->
+<table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="#1F4E79">
+    <tr>
+        <td align="center">
+            <font color="white">
+                &copy; 2026 Universidad T&eacute;cnica de Manab&iacute; &mdash; Departamento de TI<br>
+                Sistema Help Desk v1.0 &nbsp;|&nbsp;
+                <a href="index.html" style="color:#D6E4F0;">Dashboard</a> &nbsp;|&nbsp;
+                <a href="reportar.html" style="color:#D6E4F0;">Reportar</a> &nbsp;|&nbsp;
+                <a href="tickets.html" style="color:#D6E4F0;">Tickets</a>
+            </font>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

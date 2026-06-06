@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk UTM - Listado de Tickets</title>
+</head>
+<body bgcolor="#F0F4F8">
+
+<!-- ENCABEZADO PRINCIPAL -->
+<table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="#1F4E79">
+    <tr>
+        <td align="center">
+            <font color="white" size="6"><b>&#128187; SISTEMA HELP DESK &mdash; UTM</b></font><br>
+            <font color="#D6E4F0" size="3">Universidad T&eacute;cnica de Manab&iacute; &mdash; Soporte T&eacute;cnico Institucional</font>
+        </td>
+    </tr>
+</table>
+
+<!-- BARRA DE NAVEGACIÓN -->
+<table width="100%" border="2" cellpadding="8" cellspacing="0" bgcolor="#2E75B6">
+    <tr>
+        <td width="33%" align="center">
+            <font color="white">&#127968; <a href="index.html" style="color:white;">Dashboard</a></font>
+        </td>
+        <td width="33%" align="center">
+            <font color="white">&#128221; <a href="reportar.html" style="color:white;">Reportar Incidente</a></font>
+        </td>
+        <td width="33%" align="center" bgcolor="#1F4E79">
+            <font color="white"><b>&#128203; <a href="tickets.html" style="color:white;">Ver Tickets</a></b></font>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<!-- CONTENIDO PRINCIPAL -->
+<table width="100%" border="0" cellpadding="8" cellspacing="6">
+    <tr valign="top">
+
+        <!-- COLUMNA PRINCIPAL -->
+        <td width="80%">
+
+            <!-- INTRODUCCIÓN -->
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#1F4E79">
+                        <font color="white" size="4"><b>&#128203; Listado de Tickets Registrados</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        A continuaci&oacute;n se muestran todos los tickets ingresados al sistema,
+                        organizados por nivel de prioridad. Para registrar un nuevo incidente
+                        utilice <a href="reportar.html"><b>Reportar Incidente</b></a>.
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- TICKETS PRIORIDAD ALTA -->
+            <a name="alta"></a>
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#C0392B">
+                        <font color="white" size="4"><b>&#128308; Prioridad ALTA &mdash; Atenci&oacute;n inmediata (m&aacute;x. 2 horas)</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                            <thead>
+                                <tr bgcolor="#E8C4C4">
+                                    <th>ID Ticket</th>
+                                    <th>T&iacute;tulo del Incidente</th>
+                                    <th>Categor&iacute;a</th>
+                                    <th>Solicitante</th>
+                                    <th>Departamento</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr bgcolor="#FFF5F5">
+                                    <td align="center"><b>TKT-001</b></td>
+                                    <td>Ca&iacute;da total del servidor de correo institucional</td>
+                                    <td align="center">&#127760; Red</td>
+                                    <td>Mar&iacute;a L&oacute;pez</td>
+                                    <td>Rectorado</td>
+                                    <td align="center">2026-06-01</td>
+                                    <td align="center" bgcolor="#FFF3CD"><b>En Proceso</b></td>
+                                </tr>
+                                <tr bgcolor="#FFFFFF">
+                                    <td align="center"><b>TKT-002</b></td>
+                                    <td>Sin acceso a Internet en Facultad de Ciencias Inform&aacute;ticas</td>
+                                    <td align="center">&#127760; Red</td>
+                                    <td>Carlos Mej&iacute;a</td>
+                                    <td>FCI</td>
+                                    <td align="center">2026-06-02</td>
+                                    <td align="center" bgcolor="#FFE0E0"><b>Abierto</b></td>
+                                </tr>
+                                <tr bgcolor="#FFF5F5">
+                                    <td align="center"><b>TKT-003</b></td>
+                                    <td>Servidor de base de datos no responde</td>
+                                    <td align="center">&#128421; Hardware</td>
+                                    <td>Ana Torres</td>
+                                    <td>Depto. TI</td>
+                                    <td align="center">2026-06-03</td>
+                                    <td align="center" bgcolor="#FFF3CD"><b>En Proceso</b></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- TICKETS PRIORIDAD MEDIA -->
+            <a name="media"></a>
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#E67E22">
+                        <font color="white" size="4"><b>&#128992; Prioridad MEDIA &mdash; Atenci&oacute;n en 24 horas</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                            <thead>
+                                <tr bgcolor="#F5DEB3">
+                                    <th>ID Ticket</th>
+                                    <th>T&iacute;tulo del Incidente</th>
+                                    <th>Categor&iacute;a</th>
+                                    <th>Solicitante</th>
+                                    <th>Departamento</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr bgcolor="#FFFAF0">
+                                    <td align="center"><b>TKT-004</b></td>
+                                    <td>Impresora del laboratorio 2 no imprime en color</td>
+                                    <td align="center">&#128421; Hardware</td>
+                                    <td>Pedro Jim&eacute;nez</td>
+                                    <td>Laboratorio 2</td>
+                                    <td align="center">2026-06-01</td>
+                                    <td align="center" bgcolor="#FFE0E0"><b>Abierto</b></td>
+                                </tr>
+                                <tr bgcolor="#FFFFFF">
+                                    <td align="center"><b>TKT-005</b></td>
+                                    <td>Sistema acad&eacute;mico lento durante per&iacute;odo de matr&iacute;cula</td>
+                                    <td align="center">&#128187; Software</td>
+                                    <td>Luc&iacute;a Fern&aacute;ndez</td>
+                                    <td>Secretar&iacute;a General</td>
+                                    <td align="center">2026-06-02</td>
+                                    <td align="center" bgcolor="#D5F5E3"><b>Resuelto</b></td>
+                                </tr>
+                                <tr bgcolor="#FFFAF0">
+                                    <td align="center"><b>TKT-006</b></td>
+                                    <td>Licencias de Microsoft Office vencidas en sala de docentes</td>
+                                    <td align="center">&#128187; Software</td>
+                                    <td>Roberto Cruz</td>
+                                    <td>Docentes</td>
+                                    <td align="center">2026-06-03</td>
+                                    <td align="center" bgcolor="#FFE0E0"><b>Abierto</b></td>
+                                </tr>
+                                <tr bgcolor="#FFFFFF">
+                                    <td align="center"><b>TKT-007</b></td>
+                                    <td>Proyector del aula 305 sin imagen al conectar HDMI</td>
+                                    <td align="center">&#128421; Hardware</td>
+                                    <td>Diana Saltos</td>
+                                    <td>Docentes</td>
+                                    <td align="center">2026-06-04</td>
+                                    <td align="center" bgcolor="#FFE0E0"><b>Abierto</b></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- TICKETS PRIORIDAD BAJA -->
+            <a name="baja"></a>
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#27AE60">
+                        <font color="white" size="4"><b>&#128994; Prioridad BAJA &mdash; Atenci&oacute;n en 72 horas</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                            <thead>
+                                <tr bgcolor="#C8E6C9">
+                                    <th>ID Ticket</th>
+                                    <th>T&iacute;tulo del Incidente</th>
+                                    <th>Categor&iacute;a</th>
+                                    <th>Solicitante</th>
+                                    <th>Departamento</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr bgcolor="#F9FFF9">
+                                    <td align="center"><b>TKT-008</b></td>
+                                    <td>Solicitud de instalaci&oacute;n de software estad&iacute;stico SPSS</td>
+                                    <td align="center">&#128187; Software</td>
+                                    <td>Juan Mora</td>
+                                    <td>Investigaci&oacute;n</td>
+                                    <td align="center">2026-05-30</td>
+                                    <td align="center" bgcolor="#D5F5E3"><b>Resuelto</b></td>
+                                </tr>
+                                <tr bgcolor="#FFFFFF">
+                                    <td align="center"><b>TKT-009</b></td>
+                                    <td>Mouse de escritorio deteriorado en oficina administrativa</td>
+                                    <td align="center">&#128421; Hardware</td>
+                                    <td>Carla V&eacute;lez</td>
+                                    <td>Administraci&oacute;n</td>
+                                    <td align="center">2026-05-31</td>
+                                    <td align="center" bgcolor="#D5F5E3"><b>Resuelto</b></td>
+                                </tr>
+                                <tr bgcolor="#F9FFF9">
+                                    <td align="center"><b>TKT-010</b></td>
+                                    <td>Crear cuenta de correo institucional para nuevo docente</td>
+                                    <td align="center">&#128187; Software</td>
+                                    <td>Jorge Ram&iacute;rez</td>
+                                    <td>Recursos Humanos</td>
+                                    <td align="center">2026-06-04</td>
+                                    <td align="center" bgcolor="#FFE0E0"><b>Abierto</b></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- RESUMEN GENERAL -->
+            <table width="100%" border="2" cellpadding="12" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#1F4E79">
+                        <font color="white" size="4"><b>&#128202; Resumen General</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                            <tr>
+                                <td width="50%" valign="top">
+                                    <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                                        <tr bgcolor="#D6E4F0">
+                                            <th colspan="2">Por Categor&iacute;a</th>
+                                        </tr>
+                                        <tr>
+                                            <td>&#127760; Red</td>
+                                            <td align="center">2 tickets</td>
+                                        </tr>
+                                        <tr bgcolor="#F5F5F5">
+                                            <td>&#128421; Hardware</td>
+                                            <td align="center">5 tickets</td>
+                                        </tr>
+                                        <tr>
+                                            <td>&#128187; Software</td>
+                                            <td align="center">3 tickets</td>
+                                        </tr>
+                                        <tr bgcolor="#D6E4F0">
+                                            <td><b>Total</b></td>
+                                            <td align="center"><b>10 tickets</b></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="50%" valign="top">
+                                    <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                                        <tr bgcolor="#D6E4F0">
+                                            <th colspan="2">Por Estado</th>
+                                        </tr>
+                                        <tr bgcolor="#FFE0E0">
+                                            <td>&#128308; Abiertos</td>
+                                            <td align="center">6 tickets</td>
+                                        </tr>
+                                        <tr bgcolor="#FFF3CD">
+                                            <td>&#128992; En Proceso</td>
+                                            <td align="center">2 tickets</td>
+                                        </tr>
+                                        <tr bgcolor="#D5F5E3">
+                                            <td>&#128994; Resueltos</td>
+                                            <td align="center">2 tickets</td>
+                                        </tr>
+                                        <tr bgcolor="#D6E4F0">
+                                            <td><b>Total</b></td>
+                                            <td align="center"><b>10 tickets</b></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+
+        <!-- BARRA LATERAL -->
+        <td width="20%" valign="top">
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#128204; Filtros R&aacute;pidos</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                            <tr bgcolor="#FFE0E0">
+                                <td align="center">
+                                    <a href="#alta">&#128308; Alta</a>
+                                </td>
+                            </tr>
+                            <tr bgcolor="#FFF3CD">
+                                <td align="center">
+                                    <a href="#media">&#128992; Media</a>
+                                </td>
+                            </tr>
+                            <tr bgcolor="#D5F5E3">
+                                <td align="center">
+                                    <a href="#baja">&#128994; Baja</a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#9889; Acciones</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                            <tr bgcolor="#EAF4FF">
+                                <td align="center">
+                                    <a href="reportar.html">&#128221; Nuevo Ticket</a>
+                                </td>
+                            </tr>
+                            <tr bgcolor="#F0F4F8">
+                                <td align="center">
+                                    <a href="index.html">&#127968; Dashboard</a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="white">
+                <tr>
+                    <td bgcolor="#2E75B6" align="center">
+                        <font color="white"><b>&#128202; Conteo</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+                            <tr><td>Total tickets</td><td align="center"><b>10</b></td></tr>
+                            <tr bgcolor="#FFE0E0"><td>Abiertos</td><td align="center"><b>6</b></td></tr>
+                            <tr bgcolor="#FFF3CD"><td>En proceso</td><td align="center"><b>2</b></td></tr>
+                            <tr bgcolor="#D5F5E3"><td>Resueltos</td><td align="center"><b>2</b></td></tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+</table>
+
+<!-- PIE DE PÁGINA -->
+<table width="100%" border="2" cellpadding="10" cellspacing="0" bgcolor="#1F4E79">
+    <tr>
+        <td align="center">
+            <font color="white">
+                &copy; 2026 Universidad T&eacute;cnica de Manab&iacute; &mdash; Departamento de TI<br>
+                Sistema Help Desk v1.0 &nbsp;|&nbsp;
+                <a href="index.html" style="color:#D6E4F0;">Dashboard</a> &nbsp;|&nbsp;
+                <a href="reportar.html" style="color:#D6E4F0;">Reportar</a> &nbsp;|&nbsp;
+                <a href="tickets.html" style="color:#D6E4F0;">Tickets</a>
+            </font>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
